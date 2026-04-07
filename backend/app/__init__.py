@@ -1,0 +1,1 @@
+"""MediaRec backend application."""
